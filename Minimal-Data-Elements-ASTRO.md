@@ -2,7 +2,7 @@ This page is the starting page for the work the group is doing on making a data 
 
 # Minimal Data Elements
 
-##Treatment Course Data Elements 
+## Treatment Course Data Elements 
 
 | Data Element | Definition | Detail |
 | ------------ | ---------- | ------ |
@@ -14,7 +14,7 @@ This page is the starting page for the work the group is doing on making a data 
 |Start date of treatment|Indicates the date on which the patient commences course of delivered radiation treatment|MMDDYYYY|
 |End date of treatment|Indicates the date on which the patient ends/completes a course of delivered radiation treatment|	MMDDYYYY|
 
-##Prescribed Dose Level Data Elements
+## Prescribed Dose Level Data Elements
 
 | Data Element | Definition | Detail |
 | ------------ | ---------- | ------ |
@@ -23,6 +23,5 @@ This page is the starting page for the work the group is doing on making a data 
 |Total dose delivered for each prescribed dose level|Dose delivered to each dose level|cGy|
 
 # Links
-[MDE - ASTRO](https://www.astro.org/Patient-Care-and-Research/Clinical-Practice-Statements/Minimum-Data-Element)
-
-[Bona et al paper on "Ontology-Enhanced Representations of Non-image Data in The Cancer Imaging Archive"](http://ceur-ws.org/Vol-2285/ICBO_2018_paper_37.pdf)
+* [MDE - ASTRO](https://www.astro.org/Patient-Care-and-Research/Clinical-Practice-Statements/Minimum-Data-Element)
+* [Bona et al paper on "Ontology-Enhanced Representations of Non-image Data in The Cancer Imaging Archive"](http://ceur-ws.org/Vol-2285/ICBO_2018_paper_37.pdf)
