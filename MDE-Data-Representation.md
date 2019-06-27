@@ -4,4 +4,11 @@ Below is a Google drawing which can be edited at the following [Google Drawing L
 
 # Notes
 * Bona et al uses IAO:Identifier but that is deprecated. Using NCIT:Identifier instead, with the caveat that the OBO version of NCIT is seen as experimental...
-* Bona et al states _"Note that an OWL reasoner could infer more specific types for these instances from the assertions in Figure 2, and from logical definitions in the Disease Ontology, concluding e.g. that the instance of cancer inhering in the patient’s lung is an instance of lung cancer."_ but this is not true imo. The disease ontology states the e.g. the equivalent class of doid:"Prostate Cancer" is doid:Cancer ro:"located in" some uberon:"Prostate". 
+* Bona et al states _"Note that an OWL reasoner could infer more specific types for these instances from the assertions in Figure 2, and from logical definitions in the Disease Ontology, concluding e.g. that the instance of cancer inhering in the patient’s lung is an instance of lung cancer."_ but this is not true imo. 
+The disease ontology states for prostate cancer as the equivalent class
+`cancer and (located in some prostate gland)`
+Two comments on that
+
+* * To use this reasoning from doid we should use the `ro:located in` property and not the `ro: inheres in` property that Bona et al suggested. 
+
+* * I don't like this reasoning as a prostate cancer which has metastasized to spine, is still a prostate cancer even if it is not in the prostate (indeed the prostate might no longer be present at all) and it is not a bone cancer even if it is in the bone. 
