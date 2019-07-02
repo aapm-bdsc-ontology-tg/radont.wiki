@@ -9,6 +9,6 @@ The disease ontology states for prostate cancer as the equivalent class
 `cancer and (located in some prostate gland)`
 Two comments on that
 
-* * To use this reasoning from doid we should use the `ro:located in` property and not the `ro: inheres in` property that Bona et al suggested. 
+  * To use this reasoning from doid we should use the `ro:located in` property and not the `ro: inheres in` property that Bona et al suggested. 
 
-* * I don't like this reasoning as a prostate cancer which has metastasized to spine, is still a prostate cancer even if it is not located in the prostate (indeed the prostate might no longer be present at all) and it is not a bone cancer even if it is located in the bone. Furthermore located in has independent continuant as its domain and its range. Inheres in assumes its domain is a dependent continuant, which is probably more correct for disorders. 
+  * I don't like this reasoning as a prostate cancer which has metastasized to spine, is still a prostate cancer even if it is not located in the prostate (indeed the prostate might no longer be present at all) and it is not a bone cancer even if it is located in the bone. Furthermore located in has independent continuant as its domain and its range. Inheres in assumes its domain is a dependent continuant, which is probably more correct for disorders. 
