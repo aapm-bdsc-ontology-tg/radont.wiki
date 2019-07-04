@@ -22,6 +22,7 @@ This page is the starting page for the work the group is doing on making a data 
 |Total dose planned for each prescribed dose level|Dose prescribed to each dose level|cGy|
 |Total dose delivered for each prescribed dose level|Dose delivered to each dose level|cGy|
 
+## Anatomic site
 The STandards for Oncology Registry Entry (STORE) primary site are _"The instructions for coding primary site are found in the “Topography” section of the ICD-O-3 “Coding Guidelines for Topography and Morphology” (ICD-O-3 pp. 23–26)."_
 Now if one looks at the mentioned Topography section of ICD-O-3 a problem occurs because _"The topography code indicates the site of origin of  a  neoplasm;  in  other  words,  where  the  tumor  arose"_ 
 This is NOT what we mean by site I think, the site of a bone metastasis of breast cancer origin is the bone and not the breast. 
