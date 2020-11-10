@@ -1,0 +1,3 @@
+# How do we deal with fundamental particles? (10 Nov 20)
+
+Originally we had a number of classes from CHEBI listed directly under "entity". I moved them under "continuant", but looking at if further, I think the structure we have is a bit too convoluted.  I think we should just put the basic radiation types in which we are interested (electrons, photons, protons, neutrons, ions) as classes (CHEBI-defined) directly under continuants.  I believe we can do that (that is, not put the entire taxonomy down to the individual level), can we not?
