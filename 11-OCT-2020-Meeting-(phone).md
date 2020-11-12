@@ -1,0 +1,8 @@
+Andre and Mark were on the call.  Discussed a number of additions/changes Mark had made to the OWL file.  Of note, we are satisfied with the state of fractions and dose.  We decided that using "process boundary" as the BFO category for beginning and ending treatments makes more sense than the 0-dim BFO class.  Short discussion about "courses".  Difficulty is that there is no community standard for what a course is.  Conclusion was to wait for AAPM Big Data committee and ASTRO to settle on a definition--our current stance is to provide all of the components and everyone can mix and match as meets their needs.
+
+Fundamental particles:  So far we have imported some CHEBI classes but they don't always meet our needs.  Some points:
+     > In the formal ontology, we should incorporate some basic physics, e.g. hadron identity, etc, but for application ontologies, it may be alright to just import CHEBI:electrons, etc without the higher taxonomy.                                       
+     > There are multiple ways of classifying fundamental particles--we should choose those characteristics that best match out domain of radiation oncology, e.g. quarks not so important but hadrons are.
+     > Andre said that CHEBI has responded well to his earlier requests for additional particles.  We need to go this route for things like Ir-192 and PET isotopes.
+
+Moving to more clinical realm: We discussed starting the process of mapping the ontology to databases and EHR's. Andre has used "r2rml" (W3C) and we both decided that we will begin this as soon as possible.
