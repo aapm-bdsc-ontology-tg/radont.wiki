@@ -7,6 +7,7 @@ I have put modality and technique under IAO classes and am relying on property "
 > > > > directive information entity
 > > > > > action specification
 > > > > > > modality_specification
+
 > > > > > > technique_specification
 
 For modality, the axioms are as follows (again, in main directory you can see a protege screenshot and you can download radiant_PM.owl)
