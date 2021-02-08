@@ -11,8 +11,14 @@ I have put modality and technique under IAO classes and am relying on property "
 > > > > > > technique_specification
 
 For modality, the axioms are as follows (again, in main directory you can see a protege screenshot and you can download radiant_PM.owl)
-'has part' exactly 1 technique_specification
-'has part' min 1 'subatomic particle'
-'participates in' some 'radiation therapy procedure'
+* 'has part' exactly 1 technique_specification
+* 'has part' min 1 'subatomic particle'
+* 'participates in' some 'radiation therapy procedure'
 
 Similarly for technique, though for that the list is a little longer and is more equipment oriented.
+* 'has part' exactly 1 'radiation therapy device'
+* 'has part' exactly 1 'radiation therapy plan specification'
+* 'has part' exactly 1 'subatomic particle'
+* 'has part' min 1 dose_rate
+* 'has part' some collimator
+* 'participates in' some 'radiation therapy procedure'
