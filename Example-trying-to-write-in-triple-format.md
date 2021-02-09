@@ -1,16 +1,16 @@
 Here is a quick effort to show show how we can match the ontology to the ASTRO's MDE and an example patient from our database. (I make no claim of accuracy or even intelligibility)
 
-# Play with a sample case:
-# Patient: MOSAIQ:PATIENT
-# Patient name: Tom Bayes
-# Site: pelvis
-# Total dose: 25 Gy
-# Fraction dose: 5 Gy
-# No. of Fractions: Total dose / fraction dose
-# Modality: EBRT-photons, 10 MV
-# Technique: VMAT
-# Device: Alki
-# Image guidance: CBCT
+* Play with a sample case:
+* Patient: MOSAIQ:PATIENT
+* Patient name: Tom Bayes
+* Site: pelvis
+* Total dose: 25 Gy
+* Fraction dose: 5 Gy
+* No. of Fractions: Total dose / fraction dose
+* Modality: EBRT-photons, 10 MV
+* Technique: VMAT
+* Device: Alki
+* Image guidance: CBCT
 
 # MOSAIQ:  name space of UW's OIS
 # foaf:  name space of friends of a friend ontology
