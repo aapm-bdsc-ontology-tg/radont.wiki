@@ -1,3 +1,5 @@
+
+***
 Here is a quick effort to show show how we can match the ontology to the ASTRO's MDE and an example patient from our database. (I make no claim of accuracy or even intelligibility)
 
 * Play with a sample case:
@@ -12,12 +14,16 @@ Here is a quick effort to show show how we can match the ontology to the ASTRO's
 * Device: Alki
 * Image guidance: CBCT
 
+***
+
 * MOSAIQ:  name space of UW's OIS
 * foaf:  name space of friends of a friend ontology
 * ICD10: name space for tumor diagnoses
 * anat: name space for yet to be decided anatomy ontology
 * SOO:  name space of some other ontology which we haven't decided on yet
 * rto: our ontology
+
+***
 
 * <MOSAIQ:PATIENT> rdf#type <rto:patient>
 * <MOSAIQ:PATIENT> foaf#name "Tom Bayes"
