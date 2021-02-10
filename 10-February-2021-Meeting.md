@@ -1,0 +1,3 @@
+Attendance: Mark Phillips, Andre Dekker, Jonathan Bona, Peter Gabriel, Chuck Mayo
+
+The discussion was centered on the concepts of modality and technique in response to ASTRO/mCode using these terms in defining the essential data elements.  This discussion led to a number of more philosophical discussions regarding ontologies and matching to data.  A few points of the discussion are listed below but they do not encapsulate all of the ideas.  As a side note, Peter tidied up this Github site, pruning all but the main branch.  
