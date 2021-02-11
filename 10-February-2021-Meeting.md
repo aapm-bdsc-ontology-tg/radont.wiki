@@ -1,3 +1,9 @@
 Attendance: Mark Phillips, Andre Dekker, Jonathan Bona, Peter Gabriel, Chuck Mayo
 
-The discussion was centered on the concepts of modality and technique in response to ASTRO/mCode using these terms in defining the essential data elements.  This discussion led to a number of more philosophical discussions regarding ontologies and matching to data.  A few points of the discussion are listed below but they do not encapsulate all of the ideas.  As a side note, Peter tidied up this Github site, pruning all but the main branch.  
+The discussion was centered on the concepts of modality and technique in response to ASTRO/mCode using these terms in defining the essential data elements.  This discussion led to a number of more philosophical discussions regarding ontologies and matching to data.  A few points of the discussion are listed below but they do not encapsulate all of the ideas.  As a side note, Peter tidied up this Github site, pruning all but the main branch.  From here on, the file "radont.owl" will be the working ontology.  We will let github keep track of new versions.  Also, a reminder that some of the detailed comments are placed in the Issues section.
+
+* Discussion about the difference between things that are unrealized concepts, such as plans, and the actual treatment that embodies the plan.  For the former, we are generally using subclasses of defined in IAO which are different flavors of "specifications".  For the latter, we are using classes under the general class of "planned processes".  
+
+* Andre made the good point that a subclass inherits all of the axioms of its parent.  Also that a subclass has something that is more particular, i.e. differentiates itself from the parent class. Also pointed out the ability for a given thing to be a "type" of several classes, e.g. if EBRT_with_photons is defined and EBRT_IORT is defined, then a given treatment can be a type of both.
+
+* Overall, attitude is that we do not want to define as classes "modality" and "technique" except perhaps as information artifacts for recording purposes.  
