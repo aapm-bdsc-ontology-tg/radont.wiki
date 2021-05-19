@@ -1,0 +1,7 @@
+Attending: Mark Phillips, Andre Dekker, Peter Gabriel, Jonathon Bona, Chuck Mayo
+
+> Earlier, Chuck had given us a link to the Operational Ontology for Radiation Oncology (OORO) being constructed by the BDSC.  It is intended to define the concepts that physicians need for a complete description of patient care.  It represents the mCode model to a large degree, which is a much larger domain than our ontology.  This ontology differs quite a bit in structure from the BFO model and may be better characterized as an information representation.  There was discussion about the intent and structure of the OORO and how it maps to our ontology.
+
+> Chuck gave us some background on the genesis and intent of the OORO effort.  We discussed how to use it and relate our efforts to those of the BDSC. Our main conclusion is that we should provide some feedback to BDSC in the form of a mapping of relevant clinical data.  Mark and Andre will work on a prostate use case, first starting with a planned treatment, then expanding to the larger view of a course.
+
+> The consensus was that many of the concepts in the OORO are defined in other ontologies and it will be up to us to identify the best sources and incorporate the elements in our ontology.  SNOMED seems to be a popular source, but it is not actually an ontology. NCIT is also a very good source of these concepts.  Our project to map clinical data to our ontology will help us identify which concepts are needed first and then what will come later as it matures.
