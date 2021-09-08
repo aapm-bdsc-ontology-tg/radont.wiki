@@ -6,9 +6,13 @@ Attending: Mark Phillips, Andre Dekker, Peter Gabriel, Jonathan Bona
 > look at ASTRO use cases--Mark will choose a few
 * Come to consensus on an alpha version of radont
 > which ontologies to use
+
 > instance level: maybe recommend an ontology (say for disease) rather than importing a disease ontology; can point to a particular ontology URI for the object of the triple.
 * What is the process of turning our working ontology into an OBO foundry ontology (must be able to meet use case)
 > need to get a namespace
+
 > come to consensus on importing other ontologies (want to avoid a massive ontology)
+
 > recommended way of writing definitions--say what super type is and what differentiates this subclass from above
+
 > axiomatic definition--need to review
