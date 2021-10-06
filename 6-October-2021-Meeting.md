@@ -1,0 +1,5 @@
+Attending: Mark Phillips, Peter Gabriel, Andre Dekker
+
+* Discussion about ontop; Mark is trying to correlate rad-ont with FHIR.  Problems include loading JDBC driver into Protege, whether one has to load all ontologies for Ontop to work (Andre says yes, federated URL inferences do not work), and how to deal with equivalencing properties (as opposed to classes--Andre says in this version of Protege, you can't say much about properties).
+
+* Discussion about "course".  Possible direction for definition: A course can consists of several different procedures, e.g. boost, boost with different modality, chemotherapy, etc.  However, they should all be linked by initial intent.  What is the difference between re-imaging partway through the treatment to see if the tumor has regressed and if so, re-plan and treating a different volume after a recurrence?  The difference is that the first is planned to happen, but the latter is not planned (we don't plan for a recurrence).  Same for a break due to skin reaction.  What this implies is that a course can include a logic of processes: we will do X if Y does (or does not) happen; else do z."
